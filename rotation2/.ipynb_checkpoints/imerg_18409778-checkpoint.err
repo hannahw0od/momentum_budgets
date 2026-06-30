@@ -1,0 +1,197 @@
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lon" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+/apps/jasmin/jaspy/miniforge_envs/jaspy3.12/mf3-25.3.0-3/envs/jaspy3.12-mf3-25.3.0-3-v20250704/lib/python3.12/site-packages/dask/_task_spec.py:763: UserWarning: The specified chunks separate the stored chunks along dimension "lat" starting at index 200. This could degrade performance. Instead, consider rechunking after loading.
+  return self.func(*new_argspec, **kwargs)
+Traceback (most recent call last):
+  File "/home/users/hjwood/rotation2/av_rainfall.py", line 23, in <module>
+    end = time.time()
+          ^^^^
+NameError: name 'time' is not defined. Did you forget to import 'time'?

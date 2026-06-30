@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/users/hjwood/rotation2/monthly_rainfall.py", line 6, in <module>
+    year = int(sys.argv[1])
+           ^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
