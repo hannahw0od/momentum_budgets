@@ -2,7 +2,7 @@
 #SBATCH --job-name=pressure_derivs
 #SBATCH --output=duwdp.out
 #SBATCH --error=duwdp.err
-#SBATCH --cpus-per-task=2
+#SBATCH --cpus-per-task=1
 #SBATCH --mem=128G
 #SBATCH --time=5:00:00
 #SBATCH --partition=standard
@@ -13,4 +13,4 @@ set -euo pipefail
 
 module load jaspy
 
-python duwdp.py
+python fix_coriolis_term2.py

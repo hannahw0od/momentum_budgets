@@ -13,4 +13,4 @@ set -euo pipefail
 
 module load jaspy
 
-python duwdp.py
+python fix_coriolis_term2.py

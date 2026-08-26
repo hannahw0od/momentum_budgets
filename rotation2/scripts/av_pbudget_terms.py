@@ -21,9 +21,9 @@ mask_ds = xr.open_dataset(mask_file, **common_kwargs)
 mask = mask_ds["__xarray_dataarray_variable__"]
 
 # MOMENTUM BUDGET FIELDS
-path = "/home/users/hjwood/firstrains/era5/monthly_momentum_budget"
+path = "/home/users/hjwood/firstrains/era5/monthly_pbudget"
 fv_file = os.path.join(path, "fv.nc")
-ct2_file = os.path.join(path, "coriolis_t2.nc")
+ct2_file = os.path.join(path, "ct2_neww.nc")
 dphi_file = os.path.join(path, "dphi_dx.nc")
 duv_file = os.path.join(path, "duvdy.nc")
 duw_file = os.path.join(path, "duwdp.nc")
@@ -44,7 +44,7 @@ vdu_ds = xr.open_dataset(vdu_file, **common_kwargs)
 
 # Momentum budget terms
 fv = fv_ds.fv
-ct2 = ct2_ds.coriolis_t2
+ct2 = ct2_ds.ct2_new
 dphi = dphi_ds.dphi_dx
 duv = duv_ds.duvdy
 duw = duw_ds.duwdp
@@ -67,7 +67,7 @@ terms = [fv, ct2, dphi, duv, duw, dusq, wdu, udu, vdu]
 terms = [t.transpose("month", "pressure_level", "latitude", "longitude") for t in terms]
 
 fv, ct2, dphi, duv, duw, dusq, wdu, udu, vdu = terms
-remainder = (fv + dphi + duv + duw + dusq + wdu + vdu + udu - ct2)
+remainder = (fv + dphi + duv + duw + dusq + wdu + vdu + udu + ct2)
 
 # -----------------------------
 # Clean and split region IDs
@@ -180,8 +180,8 @@ for rid, info in region_info.items():
         + out[f"wdu_{nm}"]
         + out[f"udu_{nm}"]
         + out[f"vdu_{nm}"]
-        - out[f"ct2_{nm}"]
+        + out[f"ct2_{nm}"]
     )
 
 result_ds = xr.Dataset(out)
-result_ds.to_netcdf("av_pbudget_terms_new.nc")
+result_ds.to_netcdf("av_pbudget_terms_new2.nc")
